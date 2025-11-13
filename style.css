@@ -1,0 +1,558 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+@media screen and (max-width: 564px){
+    .first{
+       flex-wrap: wrap; 
+    }
+    .button3{
+        background-color: red;
+        border-radius: 4px;
+        border: none;
+        width: 20px;
+        height: 57px;
+        padding: 10px;
+        padding-left: 10px;
+        padding-top: 15px;
+        display: flex;
+        text-align: center;
+        color: white;
+        font-weight: 500;
+        font-size: 23px;
+        font-family: "Martel Sans", sans-serif;
+        font-family: "Poppins", sans-serif;
+        
+        
+    }
+}
+
+@media screen and (max-width: 564px){
+    .first{
+       flex-wrap: wrap; 
+    }
+}
+
+.main{
+    background-image:url("assets/images/netflix11.jpg");
+    height: 90vh;
+    background-position: center center;
+    background-size: max(1200px , 100vw);
+    position: relative;
+    background-repeat: no-repeat;
+}
+.main .box{
+    height: 90vh;
+    width: 100%;
+    opacity: 0.69;
+    background-color: black;
+    top: 0;
+    position: absolute;
+}
+
+nav{
+    justify-content: space-between;
+    display: flex;
+   height: 63px;
+    max-width: 75vw;
+    align-items: center;
+    margin: auto ;
+
+    
+    
+}
+body{
+    background-color: black;
+}
+
+.buttonn{
+    gap: 28px;
+    display: flex;
+}
+
+.button1{
+    font-weight: bold;
+    top: 10px;
+    width: 120px;
+    height: 30px;
+    background: none;
+    border-radius:4px ;
+    border-width: 1px ;
+    color: white;
+    
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;;
+    font-weight: 500;
+    border-color: rgba(255, 255, 255, 0.813) ;
+    z-index: 10;
+    position: relative;
+    font-size: 16px;
+    display: flex;
+    gap: 10px;
+    text-align: center;
+    padding-left: 23px;
+    padding-top: 4px;
+    background-color:rgba(44, 42, 42, 0.226);
+    
+    
+    
+}
+.buttonn svg{
+    margin-top: 4px;
+}
+
+.lastlast svg{
+    margin-top: 4px;
+}
+
+.button2{
+    top: 10px;
+    background-color: red ;
+    color: white;
+    width: 75px;
+    height: 32px;
+    border-radius:5px ;
+    border: none;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    font-weight: 500;
+    z-index: 10;
+    font-size: 14px;
+    position: relative;
+}
+.sepration{
+    height: 8px;
+    background-color: rgb(21, 21, 21) ;
+}
+
+nav img{
+    z-index: 10 ;
+    position: relative;
+    color: red ;
+    top: 10px;
+}
+.hero{
+    
+    display: flex;
+    height: calc(100% - 83px); 
+    align-items: center;
+    
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    gap: 25px;
+    padding: 10px;
+    
+    position: relative;
+
+}
+
+.hero> :first-child{
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-size: 45px;
+    text-align: center;
+}
+
+.hero>  :nth-child(2){
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 23px;
+    text-align: center;
+}
+
+.hero>  :nth-child(3){
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    text-align: center;
+}
+
+.hero2{
+    display: flex;
+    gap: 10px;
+}
+.button3{
+    background-color: red;
+    border-radius: 4px;
+    border: none;
+    width: 200px;
+    height: 57px;
+    padding: 10px;
+    padding-left: 19px;
+    padding-top: 15px;
+    display: flex;
+    text-align: center;
+    color: white;
+    font-weight: 500;
+    font-size: 23px;
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    
+    
+}
+.button3 svg{
+    padding: 6px;
+    padding-left: 8px;
+}
+
+
+.main input{
+    text-align:left;
+    padding: 10px;
+    width: 330px;
+    height: 36px;
+    background: none;
+    z-index: 10;
+    font-size: 16px;
+    border-width: 1px;
+    position: relative;
+    border-radius: 4px;
+    border-color: red;
+    font-weight: bold;
+}
+
+ .first{
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color:white;
+    align-items: center;
+    
+ }
+
+ .secimg img{
+
+        width: 35vw;
+        position: relative;
+        z-index: 10;
+        margin-bottom: 60px;
+    margin-top: 60px;
+        
+ }
+
+
+ .secimg{
+    position: relative;
+ }
+ .secimg video{
+    width: 30vw;
+    position: absolute;
+    right:0;
+    top: 51px;
+    margin-bottom: 60px;
+    margin-top: 60px;
+    
+ }
+
+ .first > div :first-child{
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-size: 43px;
+    margin-top: 60px;
+    
+    
+ }
+
+ .first>  div :nth-child(2){
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 23px;
+    margin-bottom: 60px;
+    
+}
+
+section.first > div{
+    display: flex;
+    flex-direction: column;
+    gap : 20px;
+}
+.second{
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color:white;
+    align-items: center;
+    
+ }
+
+ .thirdimg img{
+
+    width: 30vw;
+    position: relative;
+    z-index: 10;
+    margin-bottom: 60px;
+    margin-top: 60px;
+    
+}
+.second > div :first-child{
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-size: 43px;
+    
+    
+    
+    
+ }
+ section.second > div{
+    display: flex;
+    flex-direction: column;
+    gap : 20px;
+}
+.second>  div :nth-child(2){
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    
+    font-size: 23px;
+    font-weight: 500;
+    
+}
+.third{
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color:white;
+    align-items: center;
+    
+ }
+
+ .fourimg img{
+
+        width: 30vw;
+        position: relative;
+        z-index: 20;
+        margin-bottom: 60px;
+        margin-top: 60px;
+        overflow:hidden;
+        overflow-y: hidden;
+        overflow-x: hidden;
+ }
+
+
+ .fourimg{
+    position: relative;
+    z-index: 10;
+    
+    
+ }
+ .fourimg video{
+    
+    width: 240px;
+    position: absolute;
+    margin-left: 70px;
+    top: 35px;
+    z-index: 10;
+    overflow:hidden;
+        overflow-y: hidden;
+        overflow-x: hidden;
+    
+    
+    
+ }
+ .third > div :first-child{
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-size: 45px;
+    
+    
+ }
+
+ .third>  div :nth-child(2){
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 23px;
+    
+}
+
+section.third > div{
+    display: flex;
+    flex-direction: column;
+    gap : 20px;
+}
+
+.fourth{
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color:white;
+    align-items: center;
+    
+ }
+
+ .fiveimg img{
+
+    width: 35vw;
+    position: relative;
+    z-index: 10;
+    margin-bottom: 60px;
+        margin-top: 60px;
+    
+}
+.fourth > div :first-child{
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-size: 43px;
+    margin-top: 30px;
+    
+    
+    
+    
+    
+ }
+ section.fourth > div{
+    margin-bottom: 60px;
+        margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap : 20px;
+}
+.fourth>  div :nth-child(2){
+    
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 40px;
+    font-size: 22px;
+    
+}
+.faq{
+    color: white;
+    background-color: black;
+}
+.faq h2{
+    text-align: center;
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    margin-top: 40px;
+    font-weight: 900;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+.faqbox{
+    display: flex;
+    background-color: rgb(49, 47, 47);
+    padding: 23px;
+    margin:auto;
+    color: white;
+    width: 70vw;
+    margin-top: 10px;
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500px;
+    font-size: 21px;
+    
+    justify-content: space-between;
+    cursor: pointer;
+    
+
+}
+
+.down{
+    color: white;
+    text-align: center;
+    margin-top: 57px;
+    margin-bottom: 20px;
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    font-size: 19px;
+}
+.down2 input{
+    text-align:left;
+    padding: 10px;
+    width: 330px;
+    height: 36px;
+    background: none;
+    z-index: 10;
+    font-size: 16px;
+    border-width: 1px;
+    position: relative;
+    border-radius: 4px;
+    border-color: red;
+    font-weight: bold;
+    align-items: center;
+}
+
+.down2{
+    align-items: center;
+    margin-left: 25vw;
+    margin-bottom: 63px;
+    display: flex;
+    gap: 10px;
+}
+
+.secondlast{
+    color:rgba(255, 255, 255, 0.703);
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;
+    margin-left: 11vw;
+    margin-top: 60px;
+    margin-bottom: 30px;font-size: 14px; font-weight:300;
+    
+}
+.last1{
+    display: flex;
+    flex-direction: column;
+    color:rgba(255, 255, 255, 0.703);
+    margin-left: 11vw;
+    gap: 14px;
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;font-size: 14px;
+    font-weight: 300;
+}
+
+.last2{
+    display: flex;
+    flex-direction: column;
+    color:rgba(255, 255, 255, 0.703);
+    margin-left: 11vw;
+    gap: 14px;font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;font-size: 14px; font-weight:300;
+}
+.last3{
+    display: flex;
+    flex-direction: column;
+    color:rgba(255, 255, 255, 0.703);
+    margin-left: 11vw;
+    gap: 14px;font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;font-size: 14px; font-weight:300;
+}
+.last4{
+    display: flex;
+    flex-direction: column;
+    color:rgba(255, 255, 255, 0.703);
+    margin-left: 11vw;
+    gap: 14px;font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;font-size: 14px; font-weight:300;
+}
+.last{
+    display: flex;
+    background-position: center center;
+    background-size: max(1200px , 100vw);
+    position: relative;
+}
+
+.lastlast{
+    margin-left: 11.5vw;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+.lasttext{
+    color:rgba(255, 255, 255, 0.703);
+    margin-top: 40px;
+    font-family: "Martel Sans", sans-serif;
+    font-family: "Poppins", sans-serif;font-size: 13px;
+}
